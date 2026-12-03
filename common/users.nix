@@ -16,6 +16,14 @@
         "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFZd7G6ancBJP9NRmIjlPhy7LTPcRm3zNK77NyhcYMQ4 lovis@mars"
       ];
     };
+    limelighty = {
+      isNormalUser = true;
+      extraGroups = [ "wheel" ];
+      openssh.authorizedKeys.keys = [
+        "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILe3kPuLVgVB5bdbv5jnyRg+llxjDwD2QJM5hYz0vZ9z limelighty@morphine"
+        "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDbPhS2+Aa5gZgB/S5C/a+moXNTPXvIw8ew9gpn5ce5x limelighty@slate"
+      ];
+    };
     e1mo = {
       isNormalUser = true;
       extraGroups = [ "wheel" ]; # Enable ‘sudo’ for the user.
